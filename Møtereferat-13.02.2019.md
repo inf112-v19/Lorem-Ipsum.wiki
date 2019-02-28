@@ -1,7 +1,7 @@
 ### Deltakere
 * Øyvind
 * Emily
-* Christopher
+* Kristoffer
 
 ### Resultater siden sist møte
 * GUI med flyttbar bil ferdig. "Proof of concept"
