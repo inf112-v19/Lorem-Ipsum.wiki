@@ -1,1 +1,1 @@
-innhold part 2
+© 2019 Lorem-Ipsum All Rights Reserved
