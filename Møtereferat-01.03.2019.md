@@ -6,7 +6,7 @@
 * Henrik
 
 ### Resultater siden sist møte
-* Fikse alle møtereferatene og putt det i GitHub wiki (Øyvind)
+* Fikse alle møtereferatene og putt det i GitHub wiki
 
 ### Diskusjon / problemer / løsninger
 * Diskuterte oppsettet på spilleskjermen
