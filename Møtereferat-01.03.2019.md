@@ -12,3 +12,6 @@
 * Diskuterte oppsettet på spilleskjermen
 
 ### Nye oppgaver / plan til neste møte
+* Gameloop. Rundebasert spill (Emily, Henrik)
+* ferdigstille player og gameObjects (Kristoffer)
+* implementere alle de ulike rutene i brettet og legge inn spiller (Christopher)
