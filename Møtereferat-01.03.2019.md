@@ -15,3 +15,4 @@
 * Gameloop. Rundebasert spill (Emily, Henrik)
 * ferdigstille player og gameObjects (Kristoffer)
 * implementere alle de ulike rutene i brettet og legge inn spiller (Christopher)
+* Implementere kortene i GUI (Øyvind)
