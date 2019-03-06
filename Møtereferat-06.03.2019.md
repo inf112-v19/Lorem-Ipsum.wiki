@@ -9,7 +9,7 @@
 * Delt opp spillet i states
 * Implementere laging, deling og bruk av kort
 * Implementert kortene i det visuelle
-* Delvis ferdigstille player og GameObjects 
+* Ferdigstille player og GameObjects 
 * Delvis implementert alle de ulike rutene i brettet og å legge inn spiller
 
 ### Diskusjon / problemer / løsninger
