@@ -7,7 +7,7 @@
 * Import and build as maven project
 
 * Run the project
-    * run Main.java located: `.../src/main/java/inf112/skeleton/app/Visuals/Main.java`
+    * run Main.java located: `.../src/main/java/inf112/skeleton/app/Main.java`
 
 * Run the tests
     * tests are located in folder: `.../src/test/java/inf112/skeleton/app/`
