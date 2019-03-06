@@ -6,7 +6,7 @@
 * Henrik
 
 ### Resultater siden sist møte
-* Det visuelle og delvis logikken bak spillrundene
+* Delt opp spillet i states
 * Implementert kortene i det visuelle
 * Delvis ferdigstille player og GameObjects 
 * Delvis implementert alle de ulike rutene i brettet og å legge inn spiller
