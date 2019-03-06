@@ -1,5 +1,5 @@
 # Oblogatorisk øvelse 3
-### Deloppgave 1: Prosjekt og prosjektstructur 
+## Deloppgave 1: Prosjekt og prosjektstructur 
 
 **1.** Rollene i teamet funker utmerket, vi trenger ikke å oppdaterer hvem som er teamleader eller kundekontakt, og i tillegg trenger vi midlertidig ingen nye roller heller. Teamleader for oss er en som sørger for å følge opp oppgaver og prosjektboard. Kundekontakt for oss er gruppens hovedekspertise på domenet.
 
@@ -21,9 +21,12 @@ Vi er enige om at vi må bli bedre på:
 2. Bli bedre på Peer review.
 3. Skrive fler og bedre tester. 
 
+ 
+ 
 
 
-### Deloppgave 2: krav
+
+## Deloppgave 2: krav
 **1.** 
 * **Krav fra kunden**:
     * Kunne få alle typene bevegelseskort
