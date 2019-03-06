@@ -7,13 +7,13 @@
 
 * Vi synes gruppedynamikken er god. Vi samhandler godt og er flinke til å spille på hverandres styrker og å gjøre hverandre gode. 
 
-*Kommunikasjonen i gruppen har fungert greit, men vi kan bli enda flinkere på jevn kommunikasjon via f.eks. Slack for å få raskere respons på Peer review osv.
+* Kommunikasjonen i gruppen har fungert greit, men vi kan bli enda flinkere på jevn kommunikasjon via f.eks. Slack for å få raskere respons på Peer review osv.
 
-*Retrospektivt har vi blitt flinkere på å fordele arbeid på møter, jobbe selvstendig og i små grupper. Mellom møtene har vi opprettholdt kommunikasjonen gjennom Slack. Vi har også benyttet oss av ulike branches for segmentere prosjektets features. Dette gjorde parallelt arbeid på ulike deler av prosjektet enklere uten å interferere med hverandres midlertidig arbeid. Ting vi kan forbedre oss på er blant annet å fordele mer konkrete arbeidsoppgaver på møtene, raskere oppfølging på Slack, bli bedre på Peer review, å skrive fler og bedre tester og å skrive mer utfyllende møtereferater. 
+* Retrospektivt har vi blitt flinkere på å fordele arbeid på møter, jobbe selvstendig og i små grupper. Mellom møtene har vi opprettholdt kommunikasjonen gjennom Slack. Vi har også benyttet oss av ulike branches for segmentere prosjektets features. Dette gjorde parallelt arbeid på ulike deler av prosjektet enklere uten å interferere med hverandres midlertidig arbeid. Ting vi kan forbedre oss på er blant annet å fordele mer konkrete arbeidsoppgaver på møtene, raskere oppfølging på Slack, bli bedre på Peer review, å skrive fler og bedre tester og å skrive mer utfyllende møtereferater. 
 
 * TODO hvorfor har vi forskjellig mengde commits 
 
-* møte referat ligger i wikien
+* Møtereferat ligger i Github wikien
 
 * Fordele mer konkrete arbeidsoppgaver på møtene, bli bedre på Peer review og å skrive fler og bedre tester. 
 
