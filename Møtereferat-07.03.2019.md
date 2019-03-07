@@ -9,7 +9,7 @@
 * Delvis alt
 
 ### Diskusjon / problemer / løsninger
-* Jobber sammen med siste oppgavefordeling. Mye av det henger sammen og dermed har vi valgt å møte opp igjen dagen etter for å jobbe løse problemer sammen i lag.
+* Jobber sammen med siste oppgavefordeling. Mye av det henger sammen og dermed har vi valgt å møte opp igjen dagen etter for å løse problemer sammen i lag.
 
 ### Nye oppgaver / plan til neste møte
 (fortsatt de samme oppgavene)
