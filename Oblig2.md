@@ -72,6 +72,22 @@ Vi er enige om at vi må bli bedre på:
 
 **5.** Siden forrige iterasjon har vi klart å gjennomføre flesteparten av kravene vi tok utgangspunkt i, men likevel var det enkelte krav vi ikke klare å fullstendig fullføre før innlevering. Vårt valg å gå bort i fra vår opprinnelige implementasjon av brettet fra første iterasjon og heller bygge brettet opp selv fra “bunnen av” medførte at mye av vår tid/arbeid i denne perioden gikk ut på dette. Vi mener dette var et godt valg ettersom at vi nå har en klarere forståelse for hvordan logikken henger sammen med det grafiske som vil gjøre fremtidig arbeid lettere. Dette medførte at vi ikke klarte å fullstendig implementere runde logikken og klarte da ikke å fullføre kravene tilknyttet å spille en fullstendig runde og krav tilknyttet runde logikken. Vi har likevel klart bygge et (etter vår mening) godt rammeverk for videre arbeid med en god plan for hvordan runde logikken skal implementeres fullstendig. 
 
+## Deloppgave 3/4: kode
+* Clone the [source repository](https://github.com/inf112-v19/Lorem-Ipsum)
+    * On the command line, enter:
+    ````
+    git clone https://github.com/inf112-v19/Lorem-Ipsum.git
+    ````
+
+* Import and build as maven project
+
+* Run the project
+    * run Main.java located: `.../src/main/java/inf112/skeleton/app/Main.java`
+
+* Run the tests
+    * tests are located in folder: `.../src/test/java/inf112/skeleton/app/`
+    * tests can be run independently or as a whole in IntelliJ using `Run 'Tests in 'inf112.skeleton.app''`
+
 
 # Møtereferat
 ## Møtereferat 13.02.2019
