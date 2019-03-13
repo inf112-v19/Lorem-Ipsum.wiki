@@ -6,11 +6,15 @@
 * Henrik
 
 ### Resultater siden sist møte
+* 🥇
 
 ### Diskusjon / problemer / løsninger
 
 ### Nye oppgaver / plan til neste møte
-* Meny state. Kunne velge antall spillere(1-8). Valg av brett. (Emily)
+* Meny state. Kunne velge antall spillere(1-8). Valg av brett. Gjøres på ny branch (Emily)
 * PendingCardsGUI. skal brukes i actionState og vise hvilke kort som spilles (Øyvind)
+* Grafisk vise helse og liv (Øyvind)
 * actionState skal dele opp moves som går over flere ruter. (Christopher)
-* Flytte backup ved besøk på flagg. (Kristoffer)
+* Lage top-down player bilde (Kristoffer)
+* Static code analysis (Henrik)
+* Håndtere skalering på den grafiske (Henrik)
