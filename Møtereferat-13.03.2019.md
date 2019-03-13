@@ -11,7 +11,7 @@
 ### Diskusjon / problemer / løsninger
 
 ### Nye oppgaver / plan til neste møte
-* Meny state. Kunne velge antall spillere(1-8). Valg av brett. Gjøres på ny branch (Emily)
+* Meny state. Kunne velge antall spillere(1-8). Valg av brett. **_Gjøres på ny branch_** (Emily)
 * PendingCardsGUI. skal brukes i actionState og vise hvilke kort som spilles (Øyvind)
 * Grafisk vise helse og liv (Øyvind)
 * actionState skal dele opp moves som går over flere ruter. (Christopher)
