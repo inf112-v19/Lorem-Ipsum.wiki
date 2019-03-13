@@ -17,4 +17,4 @@
 * actionState skal dele opp moves som går over flere ruter. (Christopher)
 * Lage top-down player bilde (Kristoffer)
 * Static code analysis (Henrik)
-* Håndtere skalering på den grafiske (Henrik)
+* Håndtere skalering på det grafiske (Henrik)
