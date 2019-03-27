@@ -6,7 +6,7 @@
 * Henrik
 
 ### Resultater siden sist møte
-* 
+* Spillere får delt ut kort basert på antall helsepoeng. Kort kan også gå i lås.
 
 ### Diskusjon / problemer / løsninger
 * Skriftlige delen av den obligatoriske oppgaven
