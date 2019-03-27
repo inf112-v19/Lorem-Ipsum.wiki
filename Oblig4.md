@@ -50,7 +50,13 @@
 * Run the tests
     * tests are located in folder: `.../src/test/java/inf112/skeleton/app/`
     * tests can be run independently or as a whole in IntelliJ using `Run 'Tests in 
-    //TODO
+    //TODO - legg til manuelle tester her 
+
+* Project tested on
+    * Mac
+    * Linux (Ubuntu)
+    * Windows
+
 
 'inf112.skeleton.app''`
 
