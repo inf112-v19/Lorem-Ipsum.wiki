@@ -24,3 +24,4 @@
 * Board skal motta liste med spillere fra menystate (Christopher)
 * Grunding testing av CardManager, kortlogikk (Øyvind)
 * Implementere alle tile typene (Kristoffer)
+* Grundig testing med referat (Kristoffer)
