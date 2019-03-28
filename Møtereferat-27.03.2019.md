@@ -9,8 +9,16 @@
 * Spillere får delt ut kort basert på antall helsepoeng. Kort kan også gå i lås.
 
 ### Diskusjon / problemer / løsninger
-* Skriftlige delen av den obligatoriske oppgaven
+* Skriftlige delen av den obligatoriske oppgaven.
+  * Ferdigstilles i fellesskap på førstkommende Fredag.
 * Diskuterte prosejmetodedikken de foregående ukene.
+  * Enighet om at hyppige møter bidrar til raskere progresjon på prosjektet. Gjør det også lettere å få eierskapsforhold til kodebasen.
 * Kristoffer fikk tildelt testrolle og ansvar for testreferatet.
+  *  Testene skal lages under tett samarbeid med den som har laget koden som testes.
 
 ### Nye oppgaver / plan til neste møte
+* Spillere skal kunne sette ut flagg før spillet starter (Henrik)
+* MenyStates. Velge antall spillere. Game Over state (Emily)
+* Board skal motta liste med spillere fra menystate (Christopher)
+* Grunding testing av CardManager, kortlogikk (Øyvind)
+* Implementere alle tile typene (Kristoffer)
