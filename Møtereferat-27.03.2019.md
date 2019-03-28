@@ -8,6 +8,7 @@
 ### Resultater siden sist møte
 * Spillere får delt ut kort basert på antall helsepoeng. Kort kan også gå i lås.
 * Logikken som angår kortlogikk er flyttet fra CardHandGUI til ny klasse: CardManager
+* Spiller klassen utvidet. Indeks og isDead metode.
 
 ### Diskusjon / problemer / løsninger
 * Skriftlige delen av den obligatoriske oppgaven.
