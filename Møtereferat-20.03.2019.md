@@ -15,3 +15,6 @@
 * Gruppen skal begynne å bruke FindBugs plugin i IntelliJ. Dette vil gjøre det lettere å oppdage dårlig kodepraksis i kodebasen
 
 ### Nye oppgaver / plan til neste møte
+* Separere kortlogikk og CardGUI. (Øyvind)
+* Jobbe videre med meny skjerm (Emily)
+* Utvide Player klassen. Indeks på hver spiller. boolean på om spiller lever. (Christopher)
