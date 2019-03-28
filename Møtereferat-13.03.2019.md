@@ -6,7 +6,9 @@
 * Henrik
 
 ### Resultater siden sist møte
-* 🥇
+* Støtte for flere runder. Board har nå en reset round funksjonalitet
+* Player er utvidet. Holder nå på informasjon om retning, og også status på om kortvalg er utført.
+* Forbedringer på skalering av spillbrett
 
 ### Diskusjon / problemer / løsninger
 
