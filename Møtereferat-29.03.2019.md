@@ -15,7 +15,9 @@
 * Diskuterte retteskjemaet vi fikk fra forrige obligatoriske oppgave og hva vi måtte jobbe med.
 * Finner ut at spillet vårt tar veldig mye minne, så vi prøver å finne ut av det.
 * Peer review 
-* Planlegger å møte igjen én gang før innleveringsfristen (mest sannsynlig førstkommende søndag/mandag)
+* Planlegger å møte igjen én gang før innleveringsfristen (mest sannsynlig førstkommende søndag/mandag) 
+* Diskuterte om pauseknappen trenger å ha sin egen knapp i spillet eller om det bare er et tastetrykk fra tastaturet
 
 ### Nye oppgaver / plan til neste møte
+* Pauseknapp som ikke tar opp hele skjermen (Emily) 
 * 
