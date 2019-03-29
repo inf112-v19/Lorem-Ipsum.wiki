@@ -9,8 +9,13 @@
 * Støtte for flere runder. Board har nå en reset round funksjonalitet
 * Player er utvidet. Holder nå på informasjon om retning, og også status på om kortvalg er utført.
 * Forbedringer på skalering av spillbrett
+* Klart å sammenkoble faselogikken med brettet 
 
 ### Diskusjon / problemer / løsninger
+* Diskuterte nye arbeidsoppgaver til spillet og deretter fordelte arbeidet
+* Diskuterte om hvordan vi ville vise spillet visuelt
+* Diskuterte om vi ville ha 8 eller 6 spiller
+* Kom fram til at vi synes 6 spillere var bedre for oss enn 8 pga. 8 blir for mange spillere på en gang
 
 ### Nye oppgaver / plan til neste møte
 * Meny state. Kunne velge antall spillere(1-6). Valg av brett. **_Gjøres på ny branch_** (Emily)
