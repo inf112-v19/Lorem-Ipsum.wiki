@@ -9,7 +9,28 @@
 
 4. Kommunikasjonen i gruppen har fungert greit. Vi har blitt flinkere på jevn kommunikasjon via slack og ved å ha jevnt fordelte møter.
 
-5. ...
+5. Vi mener vi har fått til bedre komunikasjon innad i gruppen siden forrige obligatoriske oppgave. Det har vi fått til gjennom flere møter og hyppigere kontakt via slack. Siden vi er i en periode der mye funsjonalitet skal knyttes sammen har dette vært viktig. 
+
+Vi bruker fortsatt prosjektmetodikken Kanban og bruker github sitt project board som kanban board. Oppgaver på kanbanboardet har blitt lagt til i all ovedsak på møter, slik at alle har en fortåelse av hva som blir gjort. Alle har hver sine ansvarsområder og vet med det hvile oppgaver de kan ta fatt på fra kanbanboardet og eventuelt hvilke oppgaver man må hjelpe til med. Kanban boardet har blitt oppdatert i større grad med konkrete oppgaver fremfor større litt uklare oppgaver, noe vi mener har ført til bedre samhandling og kooridnering i sammenkoblingsfasen vi har vært i.
+
+Vi har også hatt fokus på å skirve flere og bedre tester slik at edge cases blir plukket opp. Dette har både vært viktig og praktisk for oss i og med at mange deler av logikken kan iteferere med hverandre og ødelegge funksjonalitet når flere deler kobles sammen. Enkelte oppgaver har måttet vente på at andre oppgaver skal bli ferdig, noe som har gitt oss tid til å lage gode tester. Kristoffer som testleder har ført til at vi har fått på plass gode manuelle tester, samt flere manuelle tester
+
+Vi mener vi fortsatt kan bli flinkere på å skrive gode og utfyllende oppgaver til Kanban boardet, siden dette er en essensiell del av prosjektmetodikken vår. Videre må vi ha fokus på dette slik av vi kan fortsette å jobbe godt hver for oss og heller koordinere arbeid sammen. peer review er noe vi har hovedsaklig gjort via tester, så her har vi et forbedrings potensiale. Vi kan for eksempel i større grad benytte oss av parprogramering for å gå gjennom koden sammen og for maksimal kunskapsoverføring.  
+
+
+bra:
+konkrete oppgaver gjennomført
+hyppigere møter (peer review)
+snakket mer gjennom slack
+flere og bedre tester
+manuelle tester
+
+dårlig:
+skirve enda mer konkrete tasks i kanbanboardet
+lage flere av de viktigste taskene på møter slik at de som har ansvarsområdet vet hvordan det de lager skal bli flettet sammen med andre deler av programmet. 
+
+
+
 
 6. ...
 
