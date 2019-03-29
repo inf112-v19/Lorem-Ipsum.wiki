@@ -3,20 +3,19 @@
 1. Kristoffer får rollen som testleder siden han har best kunnskap om hvordan spillet skal fungere og ulike edge cases som kan oppstå.
 `Mauelle tester beskrives i deloppgave 3`
 
-2. Vi føler vi har blitt mer prodktive i kodesprintene og blitt flinkere til å følge opp oppgaver på project board. I tillegg har vi blitt flinkere til å lage mer presise tasks på prodject boardet. Dette mener teamet at har gjort oppgaver mer oversiktilige og lettere å ta fatt i. 
+2. Vi føler vi har blitt mer produktive i kodesprintene og blitt flinkere til å følge opp oppgaver på project board. I tillegg har vi blitt flinkere til å lage mer presise tasks på prodject boardet. Teamet mener dette har gjort oppgaver mer oversiktlige og lettere å ta fatt i. 
 
-3. Vi synes fortsatt gruppedynamikken er god. Vi samhandler godt og er flinke til å spille på hverandres styrker og å gjøre hverandre gode. Rollene i teamet fungerer utmerket og vi tror kristoffer som testleder vil gi bedre struktur til de automatiske og manuelle testene. 
+3. Vi synes fortsatt gruppedynamikken er god. Vi samhandler godt og er flinke til å spille på hverandres styrker og å gjøre hverandre gode. Rollene i teamet fungerer utmerket og vi tror Kristoffer som testleder vil gi bedre struktur til de automatiske og manuelle testene. 
 
-4. Kommunikasjonen i gruppen har fungert greit. Vi har blitt flinkere på jevn kommunikasjon via slack og ved å ha jevnt fordelte møter.
+4. Kommunikasjonen i gruppen har fungert greit. Vi har blitt flinkere på jevn kommunikasjon via Slack og ved å ha jevnere fordelte møter.
 
-5. Vi mener vi har fått til bedre komunikasjon innad i gruppen siden forrige obligatoriske oppgave. Det har vi fått til gjennom flere møter og hyppigere kontakt via slack. Siden vi er i en periode der mye funsjonalitet skal knyttes sammen har dette vært viktig. 
+5. Vi mener vi har fått til bedre kommunikasjon innad i gruppen siden forrige obligatoriske oppgave. Det har vi fått til gjennom flere møter og hyppigere kontakt via Slack. Siden vi er i en periode der mye funksjonalitet skal knyttes sammen har dette vært viktig. 
 
-Vi bruker fortsatt prosjektmetodikken Kanban og bruker github sitt project board som kanban board. Oppgaver på kanbanboardet har blitt lagt til i all ovedsak på møter, slik at alle har en fortåelse av hva som blir gjort. Alle har hver sine ansvarsområder og vet med det hvile oppgaver de kan ta fatt på fra kanbanboardet og eventuelt hvilke oppgaver man må hjelpe til med. Kanban boardet har blitt oppdatert i større grad med konkrete oppgaver fremfor større litt uklare oppgaver, noe vi mener har ført til bedre samhandling og kooridnering i sammenkoblingsfasen vi har vært i.
+Vi bruker fortsatt prosjektmetodikken Kanban og bruker github sitt project board som kanban board. Oppgaver på kanbanboardet har blitt lagt til i all hovedsak på møter, slik at alle har en fortåelse av hva som blir gjort. Alle har hver sine ansvarsområder og vet med det hvilke oppgaver de kan ta fatt på fra kanbanboardet og eventuelt hvilke oppgaver man må hjelpe til med. Kanban boardet har blitt oppdatert i større grad med konkrete oppgaver fremfor større litt uklare oppgaver, noe vi mener har ført til bedre samhandling og koordinering i sammenkoblingsfasen vi har vært i.
 
-Vi har også hatt fokus på å skirve flere og bedre tester slik at edge cases blir plukket opp. Dette har både vært viktig og praktisk for oss i og med at mange deler av logikken kan iteferere med hverandre og ødelegge funksjonalitet når flere deler kobles sammen. Enkelte oppgaver har måttet vente på at andre oppgaver skal bli ferdig, noe som har gitt oss tid til å lage gode tester. Kristoffer som testleder har ført til at vi har fått på plass gode manuelle tester, samt flere manuelle tester
+Vi har også hatt fokus på å skirve flere og bedre tester slik at edge cases blir plukket opp. Dette har både vært viktig og praktisk for oss i og med at mange deler av logikken kan inteferere med hverandre og ødelegge funksjonalitet når flere deler kobles sammen. Enkelte oppgaver har måttet vente på at andre oppgaver skal bli ferdig, noe som har gitt oss tid til å lage gode tester. Kristoffer som testleder har ført til at vi har fått på plass gode manuelle tester, samtidig flere manuelle tester
 
-Vi mener vi fortsatt kan bli flinkere på å skrive gode og utfyllende oppgaver til Kanban boardet, siden dette er en essensiell del av prosjektmetodikken vår. Videre må vi ha fokus på dette slik av vi kan fortsette å jobbe godt hver for oss og heller koordinere arbeid sammen. peer review er noe vi har hovedsaklig gjort via tester, så her har vi et forbedrings potensiale. Vi kan for eksempel i større grad benytte oss av parprogramering for å gå gjennom koden sammen og for maksimal kunskapsoverføring.  
-
+Vi mener vi fortsatt kan bli flinkere på å skrive gode og utfyllende oppgaver til Kanban boardet, siden dette er en essensiell del av prosjektmetodikken vår. Videre må vi ha fokus på dette slik av vi kan fortsette å jobbe godt hver for oss og heller koordinere arbeid sammen. Peer review er noe vi har hovedsaklig gjort via tester, så her har vi et forbedringspotensiale. Vi kan for eksempel i større grad benytte oss av parprogrammering for å gå gjennom koden sammen og for maksimal kunnskapsoverføring.  
 
 bra:
 konkrete oppgaver gjennomført
