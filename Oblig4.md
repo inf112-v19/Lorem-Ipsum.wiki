@@ -17,21 +17,10 @@ Vi har også hatt fokus på å skrive flere og bedre tester slik at edge cases b
 
 Vi mener vi fortsatt kan bli flinkere på å skrive gode og utfyllende oppgaver til Kanban boardet, siden dette er en essensiell del av prosjektmetodikken vår. Videre må vi ha fokus på dette slik av vi kan fortsette å jobbe godt hver for oss og heller koordinere arbeid sammen. Peer review er noe vi har hovedsaklig gjort via tester, så her har vi et forbedringspotensiale. Vi kan for eksempel i større grad benytte oss av parprogrammering for å gå gjennom koden sammen og for maksimal kunnskapsoverføring.  
 
-bra:
-konkrete oppgaver gjennomført
-hyppigere møter (peer review)
-snakket mer gjennom slack
-flere og bedre tester
-manuelle tester
-
-dårlig:
-skirve enda mer konkrete tasks i kanbanboardet
-lage flere av de viktigste taskene på møter slik at de som har ansvarsområdet vet hvordan det de lager skal bli flettet sammen med andre deler av programmet. 
-
-
-
-
-6. ...
+6. Tre forbedringspunkter fra retrospektivet, som skal følges opp under neste sprint:
+* I større grad benytte parprogrammering for bedre kunnskapsoverføring og lettere per review
+* Skrive enda mer konkrete tasks til kanbanboardet
+* Prioritere å lage ny task sammen på møter, fremfor alene slik at alle har en større forståelse av progresjonen i arbeidet på prosjektet
 
 7. `Møtereferat er vedlagt nederst i dokumentet`
 
