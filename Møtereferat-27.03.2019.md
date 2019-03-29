@@ -8,7 +8,7 @@
 ### Resultater siden sist møte
 * Spillere får delt ut kort basert på antall helsepoeng. Kort kan også gå i lås.
 * Logikken som angår kortlogikk er flyttet fra CardHandGUI til ny klasse: CardManager
-* Spiller klassen utvidet. Indeks og isDead metode.
+* Spiller klassen utvidet. Indeks og isDead metode. 
 
 ### Diskusjon / problemer / løsninger
 * Skriftlige delen av den obligatoriske oppgaven.
@@ -20,7 +20,7 @@
 
 ### Nye oppgaver / plan til neste møte
 * Spillere skal kunne sette ut flagg før spillet starter (Henrik)
-* MenyStates. Velge antall spillere. Game Over state (Emily)
+* Game Over state og pauseknapp med funksjoner (Emily)
 * Board skal motta liste med spillere fra menystate (Christopher)
 * Fikse bedre testdekning av board(Christopher)
 * Grunding testing av CardManager, kortlogikk (Øyvind)
