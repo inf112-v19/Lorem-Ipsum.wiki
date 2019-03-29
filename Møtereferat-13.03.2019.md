@@ -13,7 +13,7 @@
 
 ### Diskusjon / problemer / løsninger
 * Diskuterte nye arbeidsoppgaver til spillet og deretter fordelte arbeidet
-* Diskuterte om hvordan vi ville vise spillet visuelt
+* Hadde peer review
 * Diskuterte om vi ville ha 8 eller 6 spiller
 * Kom fram til at vi synes 6 spillere var bedre for oss enn 8 pga. 8 blir for mange spillere på en gang
 
