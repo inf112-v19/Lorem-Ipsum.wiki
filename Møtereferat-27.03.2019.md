@@ -22,6 +22,7 @@
 * Spillere skal kunne sette ut flagg før spillet starter (Henrik)
 * MenyStates. Velge antall spillere. Game Over state (Emily)
 * Board skal motta liste med spillere fra menystate (Christopher)
+* Fikse bedre testdekning av board
 * Grunding testing av CardManager, kortlogikk (Øyvind)
 * Implementere alle tile typene (Kristoffer)
 * Grundig testing med referat (Kristoffer)
