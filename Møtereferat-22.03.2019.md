@@ -10,11 +10,11 @@
 * Separere kortlogikk og CardGUI
 * Utvide Player klassen. Indeks på hver spiller. boolean på om spiller lever
 
-
 ### Diskusjon / problemer / løsninger
 * Hvilke buttons vi bruker og buttons.png fra assets funker bra
 * Vi må finne nytt forsidebilde 
 * fikk litt problemer med å koble antall spillere og brettype med hele spillet
+* Drev med en del peer review
 
 ### Nye oppgaver / plan til neste møte
 * Koble valgt antall spillere og brettype med hele spillet (Henrik/Emily)
