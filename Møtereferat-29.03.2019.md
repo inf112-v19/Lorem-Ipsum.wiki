@@ -20,4 +20,4 @@
 
 ### Nye oppgaver / plan til neste møte
 * Pause State (Emily) 
-* 
+* Finne en ny løsning for å hente resurser i BoardBuilder
