@@ -11,7 +11,7 @@
 * Ny måte som håndterer innlastningen til brettet på
 
 ### Diskusjon / problemer / løsninger
-* Diskuterte om innleveringen, og gjør siste puss
+* Snakka om innleveringen, og gjør siste puss
 * Peer review
 * Refaktorert SpriteSheets til AssetsHandler, der vi bruker AssetsManager fra libGDX (fikser minnet)
 
