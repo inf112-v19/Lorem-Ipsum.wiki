@@ -19,5 +19,5 @@
 * Diskuterte om pauseknappen trenger å ha sin egen knapp i spillet eller om det bare er et tastetrykk fra tastaturet
 
 ### Nye oppgaver / plan til neste møte
-* Pauseknapp som ikke tar opp hele skjermen (Emily) 
+* Pause State (Emily) 
 * 
