@@ -13,7 +13,7 @@
 
 ### Diskusjon / problemer / løsninger
 * PauseState sin resume fungerer ikke som den skal, vi finner ut at vi har en del stages og at det ikke er den riktige stagen som blir riktig brukt til enhver tid 
-* Vi fikser det med å bruke riktig stage til enhver tid
+* Vi fikset det ved å bruke riktig stage til enhver tid
 * Fant ut at vi ikke disposer helt riktig, men vi løste det også.
 * Gikk sammen gjennom hele innleveringen og sjekket alle rundene i spillet
 * Peer Review
