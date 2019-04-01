@@ -69,6 +69,9 @@
     * Linux (Ubuntu)
     * Windows
 
+## Klassediagram
+![](https://github.com/inf112-v19/Lorem-Ipsum/blob/master/Deliverables/classdiagramOblig4.png)
+
 # Møtereferat
 ## Møtereferat 13.02.2019
 **Deltakere**
