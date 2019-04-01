@@ -10,6 +10,7 @@
 * Fikser spillets minnebruk, slik at det ikke bruker så veldig mye minne.
 * Ny måte som håndterer innlastningen til brettet på
 * Fått til det visuelle av ulike flagg til ulike spillere
+* Fått på plass manuelle testbeskrivelser
 
 ### Diskusjon / problemer / løsninger
 * Snakket og diskutert innleveringen 
