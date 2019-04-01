@@ -9,6 +9,7 @@
 * Spillere skal kunne sette ut flagg før spillet starter
 * Midlertidig Game Over state 
 * Har omplassert hvor CardManager blir laget
+* Laget klassen Text
 
 ### Diskusjon / problemer / løsninger
 * Diskuterer fortsatt litt av den skriftlige delen av den obligatoriske oppgaven. Vi tenker å bli ferdig med den i dag
