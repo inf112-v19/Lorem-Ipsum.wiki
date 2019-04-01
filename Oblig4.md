@@ -99,70 +99,73 @@
 * Static code analysis (Henrik)
 * Håndtere skalering på det grafiske (Henrik)
 
-### Deltakere
+## Møtereferat 20.03.2019
+**Deltakere**
 * Øyvind
 * Emily
 * Christopher
 * Kristoffer
 * Henrik
 
-### Resultater siden sist møte
+**Resultater siden sist møte**
 * Startet med automatisk kode analyse
 * Progresjon på meny skjermene. Utviklingen skjer i egen branch kalt menu
 * HUD ferdig. Viser liv og helse på hver spiller.
 * ActionState viser nå bare flytt over en rute per update.
 * Ferdig med ChooseBoardState der du kan velge type brett til spillet.
 
-### Diskusjon / problemer / løsninger
+**Diskusjon / problemer / løsninger**
 * Gruppen skal begynne å bruke FindBugs plugin i IntelliJ. Dette vil gjøre det lettere å oppdage dårlig kodepraksis i kodebasen
 * Problemer med å sette FindBugs plugin opp, men vi hjalp hverandre og dermed kom i mål sammen
 * Oppdaterte hverandre om hva som hadde blitt gjort siden sist møte. 
 
-### Nye oppgaver / plan til neste møte
+**Nye oppgaver / plan til neste møte**
 * Separere kortlogikk og CardGUI. (Øyvind)
 * Jobbe videre med meny skjerm/ der du kan velge spiller (Emily)
 * Utvide Player klassen. Indeks på hver spiller. boolean på om spiller lever. (Christopher)
 
-### Deltakere
+## Møtereferat 22.03.2019
+**Deltakere**
 * Øyvind
 * Emily
 * Christopher
 * Kristoffer
 * Henrik
 
-### Resultater siden sist møte
+**Resultater siden sist møte**
 * Valg av type brett til spillet før spillet begynner
 * Separere kortlogikk og CardGUI
 * Utvide Player klassen. Indeks på hver spiller. boolean på om spiller lever
 * La til tilfeldige navn til spillerne som blir valgt 
 
-### Diskusjon / problemer / løsninger
+**Diskusjon / problemer / løsninger**
 * Hvilke buttons vi bruker og buttons.png fra assets funker bra
 * Vi må finne nytt forsidebilde 
 * fikk litt problemer med å koble antall spillere og brettype med hele spillet
 * Drev med en del peer review
 * Problemer med å håndtere input i LibGDX siden Skin må mest sannsynlig bli brukt
 
-### Nye oppgaver / plan til neste møte
+**Nye oppgaver / plan til neste møte**
 * Koble valgt antall spillere og brettype med hele spillet (Henrik/Emily)
 * Spillere får delt ut kort basert på antall helsepoeng, og kan låse kort (navn)
 * Flytte logikken som angår kortlogikk fra CardHandGUI til ny klasse: CardManager (navn)
 * Utvide spillerklassen, indeks og isDead-metode (navn) 
 
-### Deltakere
+## Møtereferat 27.03.2019
+**Deltakere**
 * Øyvind
 * Emily
 * Christopher
 * Kristoffer
 * Henrik
 
-### Resultater siden sist møte
+**Resultater siden sist møte**
 * Spillere får delt ut kort basert på antall helsepoeng. Kort kan også gå i lås.
 * Logikken som angår kortlogikk er flyttet fra CardHandGUI til ny klasse: CardManager
 * Spiller klassen utvidet. Indeks og isDead metode. 
 * Koblet antall spillere og brettype med resten av spillet.
 
-### Diskusjon / problemer / løsninger
+**Diskusjon / problemer / løsninger**
 * Skriftlige delen av den obligatoriske oppgaven.
   * Ferdigstilles i fellesskap på førstkommende Fredag.
 * Diskuterte prosejmetodedikken de foregående ukene.
@@ -171,7 +174,7 @@
   *  Testene skal lages under tett samarbeid med den som har laget koden som testes.
 * Løste koblingen mellom valg av antall spillere og brettype ved å endre på en del parametere til konstruktørene til de fleste statene, også lage CardManager i ChooseBoardState.
 
-### Nye oppgaver / plan til neste møte
+**Nye oppgaver / plan til neste møte**
 * Spillere skal kunne sette ut flagg før spillet starter (Henrik)
 * Game Over state og pauseknapp med funksjoner (Emily)
 * Board skal motta liste med spillere fra menystate (Christopher)
@@ -180,20 +183,21 @@
 * Implementere alle tile typene (Kristoffer)
 * Grundig testing med referat (Kristoffer)
 
-### Deltakere
+## Møtereferat 29.03.2019
+**Deltakere**
 * Øyvind
 * Emily
 * Christopher
 * Kristoffer
 * Henrik
 
-### Resultater siden sist møte
+**Resultater siden sist møte**
 * Spillere skal kunne sette ut flagg før spillet starter
 * Midlertidig Game Over state 
 * Har omplassert hvor CardManager blir laget
 * Laget klassen Text
 
-### Diskusjon / problemer / løsninger
+**Diskusjon / problemer / løsninger**
 * Diskuterer fortsatt litt av den skriftlige delen av den obligatoriske oppgaven. Vi tenker å bli ferdig med den i dag
 * Diskuterte retteskjemaet vi fikk fra forrige obligatoriske oppgave og hva vi måtte jobbe med.
 * Finner ut at spillet vårt tar veldig mye minne, så vi prøver å finne ut av det.
@@ -201,19 +205,20 @@
 * Planlegger å møte igjen én gang før innleveringsfristen (mest sannsynlig førstkommende søndag/mandag) 
 * Diskuterte om pauseknappen trenger å ha sin egen knapp i spillet eller om det bare er et tastetrykk fra tastaturet
 
-### Nye oppgaver / plan til neste møte
+**Nye oppgaver / plan til neste møte**
 * Pause State (Emily) 
 * Finne en ny løsning for å hente resurser i BoardBuilder(Christopher)
 * Legge til visuelt flagg (Kristoffer)
 * Løse memoryleak-problemet (Henrik/Øyvind)
 
-### Deltakere
+## Møtereferat 31.03.2019
+**Deltakere**
 * Øyvind
 * Emily
 * Christopher
 * Henrik
 
-### Resultater siden sist møte
+**Resultater siden sist møte**
 * Klarte å løse input for navn til spillerne
 * Pause State 
 * Fikser spillets minnebruk, slik at det ikke bruker så veldig mye minne.
@@ -221,35 +226,36 @@
 * Fått til det visuelle av ulike flagg til ulike spillere
 * Fått på plass manuelle testbeskrivelser
 
-### Diskusjon / problemer / løsninger
+**Diskusjon / problemer / løsninger**
 * Snakket og diskutert innleveringen 
 * Peer review
 * Refaktorert SpriteSheets til AssetsHandler, der vi bruker AssetsManager fra libGDX (fikser minnet)
 
-### Nye oppgaver / plan til neste møte
+**Nye oppgaver / plan til neste møte**
 * Klassediagram (Henrik)
 * Gjøre ferdig hele innleveringen
 * Levere obligatorisk innlevering 4
 
-### Deltakere
+## Møtereferat 01.04.2019
+**Deltakere**
 * Øyvind
 * Emily
 * Christopher
 * Henrik
 
-### Resultater siden sist møte
+**Resultater siden sist møte**
 * Ny forsidebilde
 * Klassediagram
 * Gjort ferdig hele innleveringen
 * Levert innlevering 4
 * Fikset Stage og Dispose
 
-### Diskusjon / problemer / løsninger
+**Diskusjon / problemer / løsninger**
 * PauseState sin resume fungerer ikke som den skal, vi finner ut at vi har en del stages og at det ikke er den riktige stagen som blir riktig brukt til enhver tid 
 * Vi fikset det ved å bruke riktig stage til enhver tid
 * Fant ut at vi ikke disposer helt riktig, men vi løste det også.
 * Gikk sammen gjennom hele innleveringen og sjekket alle rundene i spillet
 * Peer Review
 
-### Nye oppgaver / plan til neste møte
+**Nye oppgaver / plan til neste møte**
 * Begynne å se på de resterende MVP kravene og planlegge videre arbeid for å oppnå disse
