@@ -17,6 +17,6 @@
 * Refaktorert SpriteSheets til AssetsHandler, der vi bruker AssetsManager fra libGDX (fikser minnet)
 
 ### Nye oppgaver / plan til neste møte
-* Klassediagram
+* Klassediagram (Henrik)
 * Gjøre ferdig hele innleveringen
 * Levere obligatorisk innlevering 4
