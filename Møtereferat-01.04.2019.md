@@ -3,6 +3,7 @@
 * Emily
 * Christopher
 * Henrik
+* Kristoffer
 
 ### Resultater siden sist møte
 * Ny forsidebilde
