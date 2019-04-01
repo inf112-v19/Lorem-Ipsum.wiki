@@ -21,3 +21,5 @@
 ### Nye oppgaver / plan til neste møte
 * Pause State (Emily) 
 * Finne en ny løsning for å hente resurser i BoardBuilder(Christopher)
+* Legge til visuelt flagg (Kristoffer)
+* Løse memoryleak-problemet (Henrik/Øyvind)
