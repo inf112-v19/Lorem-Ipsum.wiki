@@ -70,7 +70,4 @@
     * Windows
 
 
-'inf112.skeleton.app''`
-
-
 
