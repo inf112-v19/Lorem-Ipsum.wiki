@@ -19,4 +19,4 @@
 * Peer Review
 
 ### Nye oppgaver / plan til neste møte
-* Fortsette med MVP kravene
+* Begynne å se på de resterende MVP kravene og planlegge videre arbeid for å oppnå disse
