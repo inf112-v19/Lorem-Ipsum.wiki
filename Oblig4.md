@@ -59,7 +59,7 @@ Vi mener vi fortsatt kan bli flinkere på å skrive gode og utfyllende oppgaver 
 * Run the tests
     * Automatic tests
         * tests are located in folder: `.../src/test/java/inf112/skeleton/app/`
-        * tests can be run independently or as a whole in IntelliJ using `Run 'Tests in 
+        * tests can be run independently or as a whole in IntelliJ using `Run 'Tests in 'inf112.skeleton.app''`
     * Manual tests
         * Plassere spiller på annet enn spawntile test: Starter programmet og velger 1 spiller, prøver å trykke på           alle andre ruter enn spawntile, i tillegg til utenfor kartet. Programmet lar meg ikke fotsette før jeg velger en av Spawntilene.
         * Plassere flere spillere på samme spawntile test: Starter programmet med 2 spillere. Prøver å trykke flere ganger på samme spawntile, kun den første spilleren blir plassert.
