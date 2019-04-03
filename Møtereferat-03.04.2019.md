@@ -6,10 +6,11 @@
 * Kristoffer
 
 ### Resultater siden sist møte
-* Levert 
+* 
 
 ### Diskusjon / problemer / løsninger
-*
+* MVP krav og bryter store oppgaver ned til mindre mer spesifikke oppgaver 
+* 
 
 ### Nye oppgaver / plan til neste møte
 * 
