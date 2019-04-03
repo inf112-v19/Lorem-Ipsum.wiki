@@ -9,8 +9,14 @@
 * 
 
 ### Diskusjon / problemer / løsninger
-* MVP krav og bryter store oppgaver ned til mindre mer spesifikke oppgaver 
-* 
+* MVP krav og bryter store oppgaver ned til mindre mer spesifikke oppgaver.
+* Snakka om sist kundemøte (som var i går), og hva som ble diskutert der.
 
 ### Nye oppgaver / plan til neste møte
-* 
+* Random AI (Kristoffer) 
+* LaserBaseTile and DoubleLaserBaseTile (Kristoffer)
+* Det grafiske på Power Down og Health (Øyvind)
+* Håndtere Power Down (Øyvind/Christopher)
+* AssetHandler og Stage (Henrik)
+* Nye knapper som velger single-mode-player med AI, multiplayer lokalt eller multiplayer LAN (Emily)
+* Gå gjennom alle States og legg alt til i Table (Emily)
