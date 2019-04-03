@@ -9,7 +9,6 @@
 * Ny forsidebilde
 * Klassediagram
 * Gjort ferdig hele innleveringen
-* Levert innlevering 4
 * Fikset Stage og Dispose
 
 ### Diskusjon / problemer / løsninger
