@@ -6,7 +6,7 @@
 * Kristoffer
 
 ### Resultater siden sist møte
-* 
+* Levert obligatorisk innlevering 4
 
 ### Diskusjon / problemer / løsninger
 * MVP krav og bryter store oppgaver ned til mindre mer spesifikke oppgaver.
