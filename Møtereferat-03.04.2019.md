@@ -17,6 +17,6 @@
 * LaserBaseTile and DoubleLaserBaseTile (Kristoffer)
 * Det grafiske på Power Down og Health (Øyvind)
 * Håndtere Power Down (Øyvind/Christopher)
-* AssetHandler og Stage (Henrik)
+* Lag én AssetHandler og én Stage som er tilgjengelig til alle klasser som trenger det (Henrik)
 * Nye knapper som velger single-mode-player med AI, multiplayer lokalt eller multiplayer LAN (Emily)
 * Gå gjennom alle States og legg alt til i Table (Emily)
