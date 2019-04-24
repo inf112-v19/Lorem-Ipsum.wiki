@@ -9,7 +9,8 @@
 
 ### Diskusjon / problemer / løsninger
 * Diskutert hvordan Table fungerer
-* Sett på hverandres kode fra påskeferien
+* Sett på hverandres arbeid/kode fra påskeferien
+* 
 
 ### Nye oppgaver / plan til neste møte
 * Første del av deloppgave 1 (Kristoffer)
