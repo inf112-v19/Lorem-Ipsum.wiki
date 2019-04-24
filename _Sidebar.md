@@ -26,6 +26,8 @@
 [Møtereferat 01.04.2019](Møtereferat-01.04.2019)
 
 [Møtereferat 03.04.2019](Møtereferat-03.04.2019)
+
+[Møtereferat 24.04.2019](Møtereferat-24.04.2019)
 # Dokumentasjon
 [Build Instructions](Build-Instructions)
 # Innleveringer
