@@ -16,5 +16,5 @@
 * Første del av deloppgave 1 (Kristoffer)
 * Random AI (Kristoffer/Øyvind)
 * Klassediagram (Henrik)
-* Retrospektiv (Emily)
+* Retrospektivoppgaven av deloppgave 1 (Emily)
 * 
