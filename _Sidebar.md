@@ -34,3 +34,5 @@
 [Oblig3](Oblig3)
 
 [Oblig4](Oblig4)
+
+[Oblig5](Oblig5)
