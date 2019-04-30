@@ -8,13 +8,13 @@
 * (påskeferie, skriv noe her)
 
 ### Diskusjon / problemer / løsninger
-* Diskutert hvordan Table fungerer
-* Sett på hverandres arbeid/kode fra påskeferien
-* 
+* Diskutert om hvordan Table fungerte
+* Snakka om hvordan vi har jobbet i påskeferien, og hvilke problemer vi fikk
+* Peer Review
 
 ### Nye oppgaver / plan til neste møte
 * Første del av deloppgave 1 (Kristoffer)
 * Random AI (Kristoffer/Øyvind)
 * Klassediagram (Henrik)
 * Retrospektivoppgaven av deloppgave 1 (Emily)
-* 
+* Power Down (Christopher)
