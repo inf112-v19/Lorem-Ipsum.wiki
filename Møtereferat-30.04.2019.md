@@ -18,7 +18,6 @@
 * (skriv mer...)
 
 ### Nye oppgaver / plan til neste møte
-* Fortsette på de samme oppgavene vi fikk tildelt forrige gang (?)
+* Fortsette på de samme oppgavene vi fikk tildelt forrige gang
 * Fikse opp i koder som ble forandret under mergingen 
 * Rydde i koden
-* (skriv mer...)
