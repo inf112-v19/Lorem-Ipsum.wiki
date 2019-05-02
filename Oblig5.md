@@ -10,7 +10,7 @@
 
 * Møtereferater ligger vedlagt nederst
 
-### Retrospektiv
+### Retrospektiv med fokus på hele prosjektet
 * Vi har justert en del ting underveis, og det meste av det har gitt gode resultater. Ting vi har fikset er blant annet å endre rundelogikken til spillet. Vi fant ut at vi ikke hadde faser i spillet men bare runder, så det har vi justert, og nå funker spillrundene slik vi ønsker det. Etter hvert fant vi også ut at vi lagde veldig mange Stages under spillet, dette førte til at spillet vårt kjørte veldig tregt, så vi løste det ved å kun lage én Stage og at det er kun den som blir brukt gjennom hele spillet. Vi fant også senere ut at det var mye lurere å lage én AssetHandler (tidligere kalt Spritesheets), så det har vi også justert. Vi fant så ut at Table var ekstremt praktisk å bruke hvis vi skulle sette ting visuelt på brettet uten å måtte styre så veldig mye med koordinater og posisjoner, dermed ble Table brukt til å styre det visuelle i spillet. Vi har også blitt bedre på å klare å bryte store oppgaver ned til mindre mer spesifikke oppgaver, dette gjør at vi får mindre omfattende oppgaver og det er mer framgang siden vi ikke sitter lenge fast på store oppgaver. 
 
 * Det som har fungert best er blant annet hvor bra vi jobber sammen som et lag. Uten den gode kommunikasjonen mellom oss, og de produktive dagene hvor vi frivillig møter opp sammen for å kode og diskutere, så hadde vi ikke vært der vi er nå. Vi setter veldig pris på at alle har til enhver tid satt litt av sin fritid for å jobbe med dette prosjektet, selv med forskjellige timeplaner og fag, slik at vi kan komme i mål sammen. I tillegg er vi veldig fornøyd med hvordan vi har kommet sammen og løst prosjektmetodikken vår.
