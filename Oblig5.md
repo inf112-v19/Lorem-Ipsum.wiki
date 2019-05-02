@@ -1,7 +1,6 @@
 # Obligatorisk øvelse 5
 ## Deloppgave 1: Prosjekt og prosjektstruktur
-
-*Vi mener at vi har blitt flinkere til å sitte sammen og jobbe som en gruppe, istedenfor individuelt. Dette har gjort at vi har blitt enda mer produktive i kodesprintene og eliminerer mye av ventetiden som kan oppstå når man må vente på svar fra andre over slack eller på møter.
+* Vi mener at vi har blitt flinkere til å sitte sammen og jobbe som en gruppe, istedenfor individuelt. Dette har gjort at vi har blitt enda mer produktive i kodesprintene og eliminerer mye av ventetiden som kan oppstå når man må vente på svar fra andre over slack eller på møter.
 
 * Gruppedynamikken i teamet er god. Vi jobber godt sammen og er flinke til å hjelpe hverandre når det trengs. Under møtene er som regel alle med på planlegging og har forslag til videre arbeid på prosjektet. 
 
