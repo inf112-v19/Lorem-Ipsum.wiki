@@ -17,7 +17,6 @@
 
 * Hvis vi skulle ha fortsatt med prosjektet, så tror vi ikke at vi ville ha justert så mye. Vi har allerede justert det meste vi mener burde justeres. Likevel er det selvfølgelig alltid noe annet vi kunne ha justert for å få lagd et langt bedre spill, og det er som for eksempel å fikse spillogikken fra starten igjen slik at vi kunne ha unngått flest mulige edge cases. Et annet eksempel er å justere spillet sånn at den er mer optimalisert for networking.
 
-* Hva er det viktigste dere har lært?
 * Vi fått innsikt i systemkonstruksjonsmetoder og -arbeidsprosesser ved et lagarbeid. Vi har altså fått erfart hvordan det er å organisere et prosjekt sammen med et lag du ikke har dannet selv, og å modellere livssyklusen til et programvare. I tillegg til å ha blitt bedre på kommunisere og skildre koder til andre i teamet, så har vi også begynt å forstå mer av teorien bak vanlig notasjon for analyse og design. Vi har lært en del om LibGDX, og om hvordan du kan bruke det til å lage et spill fra bunnen av ved hjelp av objektorienterte metoder.
 
 ## Deloppgave2: Krav
