@@ -54,6 +54,7 @@ Dette er fordi vi i denne staten bruker en metode som hører etter inndata fra t
 
 * Run the project
     * run Main.java located: `.../src/main/java/inf112/skeleton/app/Main.java`
+* Java 8 is recommended
 ### Testing
 
 
