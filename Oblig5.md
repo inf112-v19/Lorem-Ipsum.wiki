@@ -166,7 +166,7 @@ Dette er fordi vi i denne staten bruker en metode som hører etter inndata fra t
 * Fikse opp i koder som ble forandret under mergingen 
 * Rydde i koden
 
-##Møtereferat 02.05.2019
+## Møtereferat 02.05.2019
 ### Deltakere
 * Øyvind
 * Emily
