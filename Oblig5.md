@@ -20,6 +20,21 @@
 * Vi fått innsikt i systemkonstruksjonsmetoder og -arbeidsprosesser ved et lagarbeid. Vi har altså fått erfart hvordan det er å organisere et prosjekt sammen med et lag du ikke har dannet selv, og å modellere livssyklusen til et programvare. I tillegg til å ha blitt bedre på kommunisere og skildre koder til andre i teamet, så har vi også begynt å forstå mer av teorien bak vanlig notasjon for analyse og design. Vi har lært en del om LibGDX, og om hvordan du kan bruke det til å lage et spill fra bunnen av ved hjelp av objektorienterte metoder.
 
 ## Deloppgave2: Krav
+* MVP krav vi har fullført:
+  * Man må kunne spille en komplett runde
+  * Man må kunne vinne spillet ved å besøke siste flagg (fullføre et spill)
+  * Det skal være lasere på brettet
+  * Det skal være hull på brettet
+  * Skademekanismer (spilleren får færre kort ved skade)
+  * Spillmekanismer for å skyte andre spillere innen rekkevidde med laser som peker rett frem
+  * fungerende samlebånd på brettet som flytter robotene
+  * fungerende gyroer på brettet som flytter robotene
+  * game over etter 3 tapte liv
+  * multiplayer over LAN eller Internet (trenger ikke gjøre noe fancy her, men må kunne spille på ulike maskiner mot hverandre)
+  * Feilhåndtering ved disconnect. (Spillet skal i hvertfall ikke kræsje)
+  * Power down
+  * samlebånd som går i dobbelt tempo
+  * spille mot AI (single-player-mode), evt spill mot random-roboter
 
 ## Deloppgave3: Kode
 
