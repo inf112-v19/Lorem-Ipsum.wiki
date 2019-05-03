@@ -34,7 +34,7 @@
   * Feilhåndtering ved disconnect. (Spillet skal i hvertfall ikke kræsje)
   * Power down
   * samlebånd som går i dobbelt tempo
-  * spille mot AI (single-player-mode), evt spill mot random-roboter
+  * spille mot random-roboter offline
 
 * Nice to have krav vi har fullført:
   * plassere flagg selv før spillet starter
