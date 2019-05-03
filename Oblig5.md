@@ -30,8 +30,8 @@
   * fungerende samlebånd på brettet som flytter robotene
   * fungerende gyroer på brettet som flytter robotene
   * game over etter 3 tapte liv
-  * multiplayer over LAN eller Internet (trenger ikke gjøre noe fancy her, men må kunne spille på ulike maskiner mot hverandre)
-  * Feilhåndtering ved disconnect. (Spillet skal i hvertfall ikke kræsje)
+  * multiplayer over LAN eller Internet
+  * Feilhåndtering ved disconnect.
   * Power down
   * samlebånd som går i dobbelt tempo
   * spille mot random-roboter offline
