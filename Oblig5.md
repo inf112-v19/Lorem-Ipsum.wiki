@@ -119,3 +119,66 @@ Dette er fordi vi i denne staten bruker en metode som hører etter inndata fra t
 * Random AI (Kristoffer)
 * LaserBaseTile and DoubleLaserBaseTile (Kristoffer)
 * Håndtere Power Down
+
+## Møtereferat 24.04.2019
+### Deltakere
+* Emily
+* Christopher
+* Henrik
+* Kristoffer
+
+### Resultater siden sist møte
+* PendingCardsGUI og PlayerInfoGUI er endret slik at de bruker table. Gir bedre resize
+* LaserBaseTile and DoubleLaserBaseTile
+
+### Diskusjon / problemer / løsninger
+* Diskutert om hvordan Table fungerte
+* Snakka om hvordan vi har jobbet i påskeferien, og hvilke problemer vi fikk
+* Peer Review
+
+### Nye oppgaver / plan til neste møte
+* Første del av deloppgave 1 (Kristoffer)
+* Random AI (Kristoffer/Øyvind)
+* Klassediagram (Henrik)
+* Retrospektivoppgaven av deloppgave 1 (Emily)
+* Power Down (Christopher)
+
+## Møtereferat 30.04.2019
+### Deltakere
+* Øyvind
+* Emily
+* Christopher
+* Henrik
+* Kristoffer
+
+### Resultater siden sist møte
+* Har satt inn Table til alt det visuelle
+
+### Diskusjon / problemer / løsninger
+* Implementering av network/host.
+  * Funket på egen lokal PC, men ikke med mange PCer.
+* Diskutert hvordan vi skulle beregne AI sin fremgangsmåte til hvert flagg.
+* Merging mellom branches og at det er lurt å pulle og merge ofte.
+* Peer Review
+
+### Nye oppgaver / plan til neste møte
+* Fortsette på de samme oppgavene vi fikk tildelt forrige gang
+* Fikse opp i koder som ble forandret under mergingen 
+* Rydde i koden
+
+##Møtereferat 02.05.2019
+### Deltakere
+* Øyvind
+* Emily
+* Henrik
+* Christopher
+
+### Resultater siden sist møte
+* Random AI ferdig. Støtter bare offline
+ 
+### Diskusjon / problemer / løsninger
+* Problemer med networkingen, funksjonen funker midlertidig bare lokalt
+
+### Nye oppgaver / plan til neste møte
+* Implementere fungerende LAN modus
+* Ferdigstille Oblig
