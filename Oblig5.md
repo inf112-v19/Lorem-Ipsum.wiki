@@ -48,22 +48,22 @@ Dette skaper ikke feil i spillets logikk da det eneste som skjer er at annimasjo
 Dette er fordi vi i denne staten bruker en metode som hører etter inndata fra tastaturet som skal brukes til å skrive inn navnene. Her har vi laget en knapp som har samme funksjon som pausekanppen.
     * For noen brukere, som har nettverksinstillinger som stopper aplikasjonen fra å se deres ip-adresse vil ikke deres ip-adresse komme opp når man prøver å velge "host". Dette endrer ikke annet enn at man må finne fram ip-adressen sin selv. Man kan fortsatt være både host og klient selv om man har disse innstillingene. 
 
-
-
+### Build instructions
 
 * Import and build as maven project
 
 * Run the project
     * run Main.java located: `.../src/main/java/inf112/skeleton/app/Main.java`
+### Testing
 
-* Tester
-    * Automatic tests
-        * tests are located in folder: `.../src/test/java/inf112/skeleton/app/`
-        * tests can be run independently or as a whole in IntelliJ using `Run 'Tests in 'inf112.skeleton.app''`
-    * Manual tests
-        * Ai spilleres kort tegnes ikke: Starter spillet med en spiller + 1 Ai spiller. Ser at når roboter og flag er plassert ut vil kun brukerens kort tegnes og når de er valgt starter runden som vanlig.
-        * Antall Ai spillere + brukerstyrte spillere kan ikke være fler enn 6: Starter spillet med og velger ulike kombinasjoner av brukerstyrte spillere og Ai spillere. Finner at det ikke er mulig å starte spillet med en kombinasjon av Aier og brukerstyrte spillere hvor det tilsammen er flere enn 6 roboter. 
+
+* Automatic tests
+    * tests are located in folder: `.../src/test/java/inf112/skeleton/app/`
+    * tests can be run independently or as a whole in IntelliJ using `Run 'Tests in 'inf112.skeleton.app''`
+* Manual tests
+    * Ai spilleres kort tegnes ikke: Starter spillet med en spiller + 1 Ai spiller. Ser at når roboter og flag er plassert ut vil kun brukerens kort tegnes og når de er valgt starter runden som vanlig.
+    * Antall Ai spillere + brukerstyrte spillere kan ikke være fler enn 6: Starter spillet med og velger ulike kombinasjoner av brukerstyrte spillere og Ai spillere. Finner at det ikke er mulig å starte spillet med en kombinasjon av Aier og brukerstyrte spillere hvor det tilsammen er flere enn 6 roboter. 
         
-            Under testingen fant jeg en bug hvor antall ai spillere ble satt til max(utfra hvor mange brukerstyrte spillere som ble valgt først) hvis "slideren" for å velge ikke blir endret på(denne skal ha 0 som standard) før spillet starter. Etter litt leting fant vi at variablen som bestemmer hvor mange Aier som skal brukes er den samme som sier hvor mange Aier som er max og oppdateres når slideren endres. Dette løste vi ved å lage 2 forskjellige variabler som holder på de forskjellige verdiene.
+        Under testingen fant jeg en bug hvor antall ai spillere ble satt til max(utfra hvor mange brukerstyrte spillere som ble valgt først) hvis "slideren" for å velge ikke blir endret på(denne skal ha 0 som standard) før spillet starter. Etter litt leting fant vi at variablen som bestemmer hvor mange Aier som skal brukes er den samme som sier hvor mange Aier som er max og oppdateres når slideren endres. Dette løste vi ved å lage 2 forskjellige variabler som holder på de forskjellige verdiene.
         
 ## Deloppgave4: Presentasjon
