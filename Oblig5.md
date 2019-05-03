@@ -41,6 +41,12 @@
 
 ## Deloppgave3: Kode
 
+* Kjente feil/svakheter
+    * Laseranimasjon gå av før robotene har blitt flyttet av bevegelsesruter på brettet.
+Dette skaper ikke feil i spillets logikk da det eneste som skjer er at annimasjonen som har med bevegelser forårsaket av brettet skjer etter at fasens animasjoner har skjedd. Laserene blir da en del av fasens animasjoner.
+    * 
+
+
 * Import and build as maven project
 
 * Run the project
