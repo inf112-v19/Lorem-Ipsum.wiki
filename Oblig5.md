@@ -66,4 +66,56 @@ Dette er fordi vi i denne staten bruker en metode som hører etter inndata fra t
         
         Under testingen fant jeg en bug hvor antall ai spillere ble satt til max(utfra hvor mange brukerstyrte spillere som ble valgt først) hvis "slideren" for å velge ikke blir endret på(denne skal ha 0 som standard) før spillet starter. Etter litt leting fant vi at variablen som bestemmer hvor mange Aier som skal brukes er den samme som sier hvor mange Aier som er max og oppdateres når slideren endres. Dette løste vi ved å lage 2 forskjellige variabler som holder på de forskjellige verdiene.
         
-## Deloppgave4: Presentasjon
+# Møtereferat
+
+## Møtereferat 03.04.2019
+### Deltakere
+* Øyvind
+* Emily
+* Christopher
+* Henrik
+* Kristoffer
+
+### Resultater siden sist møte
+* Levert obligatorisk innlevering 4
+
+### Diskusjon / problemer / løsninger
+* MVP krav og bryter store oppgaver ned til mindre mer spesifikke oppgaver.
+  * Power Down
+  * Health
+  * LaserBaseTile/DoubleLaserBaseTile
+  * Random AI
+  * AssetHandler/Stage
+  * LAN 
+* Snakka om sist kundemøte (som var i går), og hva som ble diskutert der. 
+
+
+### Nye oppgaver / plan til neste møte
+* Random AI (Kristoffer) 
+* LaserBaseTile and DoubleLaserBaseTile (Kristoffer)
+* Det grafiske på Power Down og Health (Øyvind)
+* Håndtere Power Down (Øyvind/Christopher)
+* Lag én AssetHandler og én Stage som er tilgjengelig til alle klasser som trenger det (Henrik)
+* Nye knapper som velger single-mode-player med AI, multiplayer lokalt eller multiplayer LAN (Emily)
+* Gå gjennom alle States og legg alt til i Table (Emily)
+* Legge Pause over til State sin Update (Emily)
+* Alle skal se på mulige løsninger til LAN-opplegget
+
+## Møtereferat 10.04.2019
+### Deltakere
+* Øyvind
+* Emily
+* Christopher
+* Henrik
+* Kristoffer
+
+### Resultater siden sist møte
+* Lag én AssetHandler og én Stage som er tilgjengelig til alle klasser
+
+### Diskusjon / problemer / løsninger
+* Diskuterte mulighetene på network. Skal bruke Netty. Henrik skal lage outline på nettverksløsningen
+
+### Nye oppgaver / plan til neste møte
+* Random AI (Kristoffer)
+* LaserBaseTile and DoubleLaserBaseTile (Kristoffer)
+* Håndtere Power Down
