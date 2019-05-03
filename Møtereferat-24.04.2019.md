@@ -6,6 +6,7 @@
 
 ### Resultater siden sist møte
 * PendingCardsGUI og PlayerInfoGUI er endret slik at de bruker table. Gir bedre resize
+* LaserBaseTile and DoubleLaserBaseTile
 
 ### Diskusjon / problemer / løsninger
 * Diskutert om hvordan Table fungerte
