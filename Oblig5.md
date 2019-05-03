@@ -36,6 +36,9 @@
   * samlebånd som går i dobbelt tempo
   * spille mot AI (single-player-mode), evt spill mot random-roboter
 
+* Nice to have krav vi har fullført:
+  * plassere flagg selv før spillet starter
+
 ## Deloppgave3: Kode
 
 ## Deloppgave4: Presentasjon
