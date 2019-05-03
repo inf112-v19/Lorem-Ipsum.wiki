@@ -42,8 +42,7 @@
 ## Deloppgave3: Kode
 
 * Kjente feil/svakheter
-    * Laseranimasjon gå av før robotene har blitt flyttet av bevegelsesruter på brettet.
-Dette skaper ikke feil i spillets logikk da det eneste som skjer er at annimasjonen som har med bevegelser forårsaket av brettet skjer etter at fasens animasjoner har skjedd. Laserene blir da en del av fasens animasjoner.
+    * Laseranimasjonen tegnes av og til før roboten er ferdig med flyttet sitt. Dette har ikke innvirkning på logikken til spillet, men kan oppfattes som litt merkelig i GUIen.
     * Pauseknapp (P) fungerer ikke i menyvinduet hvor man skriver inn navn til spillere for "local game"
 Dette er fordi vi i denne staten bruker en metode som hører etter inndata fra tastaturet som skal brukes til å skrive inn navnene. Her har vi laget en knapp som har samme funksjon som pausekanppen.
     * For noen brukere, som har nettverksinstillinger som stopper aplikasjonen fra å se deres ip-adresse vil ikke deres ip-adresse komme opp når man prøver å velge "host". Dette endrer ikke annet enn at man må finne fram ip-adressen sin selv. Man kan fortsatt være både host og klient selv om man har disse innstillingene. Ip-adressen sin kan man finne under nettverksinstillinger
