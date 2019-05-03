@@ -5,7 +5,7 @@
 * Kristoffer
 
 ### Resultater siden sist møte
-* (påskeferie, skriv noe her)
+* PendingCardsGUI og PlayerInfoGUI er endret slik at de bruker table. Gir bedre resize
 
 ### Diskusjon / problemer / løsninger
 * Diskutert om hvordan Table fungerte
